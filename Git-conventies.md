@@ -10,5 +10,7 @@ Als we een nieuwe branch aanmaakt geven we het een toepasselijke naam. Als het a
 
 _Voorbeeld_
 feature/Power-Up
+
 fix/Wheels-Wrong-Rotation
+
 art/Byron
