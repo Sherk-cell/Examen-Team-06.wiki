@@ -1,0 +1,1 @@
+Hier komen onze images, schetsen of (UML)diagrammen gewoon uitleggen hoe we bepaalde dingen hebben gemaakt en hoe ze werken.
