@@ -9,6 +9,7 @@ Voor art krijgt elke artist zijn eigen branch waar hij/zij zijn art pushed nadat
 Als we een nieuwe branch aanmaakt geven we het een toepasselijke naam. Als het art gerelateerd is dan zetten we art/ ervoor, als het een nieuwe feature is dan zetten we feature/ ervoor en als het een fix is zetten we fix/ ervoor. De eerste letter van de nieuwe branch IS GEEN HOOFDLETTER. Als een feature of fix meerdere woorden bevat dan voor elke spatie gebruiken we een -.
 
 _Voorbeeld_
+
 feature/Power-Up
 
 fix/Wheels-Wrong-Rotation
